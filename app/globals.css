@@ -1,0 +1,143 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-[#f4f8fb] text-slate-800 font-body antialiased;
+}
+
+::selection {
+  background: #14b8a6;
+  color: #08090d;
+}
+
+:focus-visible {
+  outline: 2px solid #14b8a6;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #eee9df;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b9afa0;
+  border-radius: 999px;
+  border: 2px solid #eee9df;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #14b8a6;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.premium-shell {
+  background:
+    linear-gradient(135deg, rgba(255,255,255,0.92), rgba(255,255,255,0.7)),
+    radial-gradient(circle at 18% 8%, rgba(20,184,166,0.12), transparent 28%),
+    radial-gradient(circle at 82% 16%, rgba(35,47,73,0.10), transparent 32%),
+    #f4f8fb;
+}
+
+.section-kicker {
+  @apply font-mono text-[10.5px] font-semibold uppercase tracking-[0.22em] text-[#0f766e];
+}
+
+.section-title {
+  @apply font-display text-2xl font-bold tracking-tight text-slate-950 sm:text-3xl;
+}
+
+.spec-rail {
+  display: flex;
+  width: max-content;
+  animation: marquee 30s linear infinite;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-[#0b1020] px-6 py-3
+           text-sm font-semibold text-white shadow-[0_14px_32px_-16px_rgba(8,10,18,0.75)]
+           transition-all duration-200 ease-out hover:-translate-y-px hover:bg-[#18233e]
+           active:translate-y-0 active:scale-[0.98] disabled:pointer-events-none disabled:opacity-40;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-6 py-3
+           text-sm font-semibold text-slate-800 shadow-sm transition-all duration-200 ease-out
+           hover:-translate-y-px hover:border-[#14b8a6]/50 hover:text-slate-950 hover:shadow-md
+           active:translate-y-0 active:scale-[0.98] disabled:pointer-events-none disabled:opacity-40;
+  }
+
+  .btn-dark {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-slate-950 px-6 py-3
+           text-sm font-semibold text-white transition-all duration-200 ease-out
+           hover:-translate-y-px hover:bg-[#18233e] hover:shadow-[0_14px_32px_-16px_rgba(8,10,18,0.65)]
+           active:translate-y-0 active:scale-[0.98] disabled:pointer-events-none disabled:opacity-40;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white px-5 py-2.5
+           text-sm font-semibold text-slate-600 transition-all duration-200 ease-out
+           hover:border-slate-300 hover:bg-slate-50 hover:text-slate-950 disabled:pointer-events-none disabled:opacity-40;
+  }
+
+  .input-field {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900
+           placeholder:text-slate-400 shadow-sm transition-all duration-200 ease-out
+           hover:border-slate-300 focus:border-[#14b8a6] focus:outline-none focus:ring-4 focus:ring-[#14b8a6]/15;
+  }
+
+  .select-field {
+    @apply input-field appearance-none bg-no-repeat pr-9 cursor-pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%238B92A6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-position: right 0.75rem center;
+    background-size: 1rem;
+  }
+
+  .form-label {
+    @apply mb-1.5 block text-xs font-semibold text-slate-600;
+  }
+
+  .card-static {
+    @apply rounded-xl2 border border-white/70 bg-white shadow-[0_18px_44px_-30px_rgba(15,17,23,0.42)]
+           transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-[#14b8a6]/30
+           hover:shadow-[0_26px_56px_-32px_rgba(15,17,23,0.48)];
+  }
+
+  .panel {
+    @apply rounded-xl2 border border-slate-200 bg-white/80;
+  }
+}

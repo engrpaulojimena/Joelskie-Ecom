@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" fill="none">
+  <!-- Circular emblem -->
+  <circle cx="24" cy="24" r="22" stroke="#3B5BFF" stroke-width="1.5" fill="none" opacity="0.9"/>
+  <circle cx="24" cy="24" r="18" stroke="#3B5BFF" stroke-width="0.7" fill="none" opacity="0.5"/>
+  <!-- J lettermark -->
+  <text x="24" y="31" font-family="sans-serif" font-weight="700" font-size="18" fill="#3B5BFF" text-anchor="middle">J</text>
+  <!-- Brand name -->
+  <text x="54" y="20" font-family="sans-serif" font-weight="700" font-size="15" fill="white" letter-spacing="1">JOELSKIE</text>
+  <text x="54" y="34" font-family="sans-serif" font-weight="400" font-size="8.5" fill="#8B92A6" letter-spacing="3">COMPUTER TRADING</text>
+</svg>
